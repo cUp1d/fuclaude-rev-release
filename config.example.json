@@ -1,0 +1,31 @@
+{
+  "bind": "0.0.0.0:8181",
+  "timeout": 120,
+  "proxy_url": "",
+  "cookie_secret": "CHANGE-ME-AT-LEAST-32-BYTES-LONG!",
+  "real_logout": false,
+  "site_password": "",
+  "signup_enabled": false,
+  "tls_fingerprint": "chrome_auto",
+  "debug": false,
+
+  "upstream": {
+    "claude_base": "https://claude.ai",
+    "sandbox_base": "https://claudeusercontent.com",
+    "cdn_base": "https://a-cdn.anthropic.com",
+    "mcp_base": "https://claudemcpcontent.com"
+  },
+
+  "proxy_paths": {
+    "sandbox": "/ext-sandbox/",
+    "cdn": "/ext-cdn/",
+    "mcp": "/ext-mcp/"
+  },
+
+  "moderation": {
+    "enabled": false,
+    "api_url": "",
+    "api_key": "",
+    "model": "omni-moderation-latest"
+  }
+}
